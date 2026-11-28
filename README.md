@@ -2,7 +2,7 @@
 
 ### Full-Stack Engineer · Open-Source Developer · Homelab Enthusiast
 
-I build software that solves real-world problems — from full-stack applications and desktop tools to self-hosted infrastructure and IoT systems.
+I build software that solves real-world problems, from full-stack applications and desktop tools to self-hosted infrastructure and IoT systems.
 
 I enjoy experimenting with new technologies, building things from scratch, and sharing useful tools with the developer community.
 
